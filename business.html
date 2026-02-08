@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Biznes AL | FORTUNA AL</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ORQA FON -->
+<div class="bg">
+    <div class="bg-gradient"></div>
+    <div class="bg-grid"></div>
+</div>
+
+<!-- CHAT PANEL -->
+<div class="chat-panel" id="chatPanel">
+    <div class="chat-header">
+        <span>Biznes AL Chat</span>
+        <button onclick="toggleChat()">✕</button>
+    </div>
+
+    <div class="chat-body">
+        <div class="chat-msg bot">
+            Assalomu alaykum.  
+            Men Biznes AL man.  
+            (Demo rejim – AI API ulanmagan)
+        </div>
+    </div>
+
+    <div class="chat-input">
+        <input type="text" placeholder="Savolingizni yozing..." disabled />
+        <button disabled>Yuborish</button>
+    </div>
+</div>
+
+<!-- ASOSIY KONTENT -->
+<main class="wrapper">
+
+    <header class="header">
+        <h1>Biznes AL</h1>
+        <p>AI yordamida biznesni tahlil qilish va rivojlantirish</p>
+    </header>
+
+    <section class="content">
+
+        <div class="card">
+            <h3>📊 Biznes reja</h3>
+            <p>
+                Bozor tahlili, maqsadli auditoriya, xarajat va daromad modeli
+                haqida asosiy tushunchalar.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🚀 Startap strategiya</h3>
+            <p>
+                G‘oyani tekshirish (MVP), risklarni kamaytirish va o‘sish rejasi.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>📈 Marketing va savdo</h3>
+            <p>
+                Raqamli marketing, reklama kanallari va mijoz bilan ishlash.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>💼 Moliyaviy boshqaruv</h3>
+            <p>
+                Pul oqimi, foyda, zarar va moliyaviy intizom asoslari.
+            </p>
+        </div>
+
+    </section>
+
+    <!-- CHAT TUGMASI -->
+    <button class="chat-btn" onclick="toggleChat()">
+        💬 Biznes AL Chat
+    </button>
+
+    <footer class="footer">
+        <button onclick="location.href='index.html'">← Asosiy sahifa</button>
+    </footer>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

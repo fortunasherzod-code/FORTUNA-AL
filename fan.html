@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Fan AL | FORTUNA AL</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- FAN ORQA FON -->
+<div class="bg fan-bg">
+    <div class="fan-light"></div>
+    <div class="fan-pattern"></div>
+</div>
+
+<!-- CHAT PANEL -->
+<div class="chat-panel fan-chat" id="chatPanel">
+    <div class="chat-header">
+        <span>Fan AL • O‘quv yordamchi</span>
+        <button onclick="toggleChat()">✕</button>
+    </div>
+
+    <div class="chat-body">
+        <div class="chat-msg bot">
+            📘 Salom!  
+            Men Fan AL — 5–11-sinf fanlarini tushuntiruvchi AI yordamchi.  
+            (Demo rejim – AI API ulanmagan)
+        </div>
+    </div>
+
+    <div class="chat-input">
+        <input type="text" placeholder="Masalan: Fizikada kuch nima?" />
+        <button onclick="sendChat()">Yuborish</button>
+    </div>
+</div>
+
+<!-- ASOSIY KONTENT -->
+<main class="wrapper">
+
+    <header class="header fan-header">
+        <h1>Fan AL</h1>
+        <p>5–11-sinflar uchun bilim va tushuntirish markazi</p>
+    </header>
+
+    <!-- FANLAR RO‘YXATI -->
+    <section class="fan-subjects">
+
+        <div class="subject math">
+            <h3>📐 Matematika</h3>
+            <p>Algebra, geometriya, tenglamalar va mantiqiy fikrlash.</p>
+        </div>
+
+        <div class="subject physics">
+            <h3>🔭 Fizika</h3>
+            <p>Harakat, kuch, energiya va tabiat qonunlari.</p>
+        </div>
+
+        <div class="subject chemistry">
+            <h3>⚗️ Kimyo</h3>
+            <p>Moddalar, reaksiyalar va elementlar dunyosi.</p>
+        </div>
+
+        <div class="subject biology">
+            <h3>🧬 Biologiya</h3>
+            <p>Tirik organizmlar, hujayra va hayot jarayonlari.</p>
+        </div>
+
+        <div class="subject geography">
+            <h3>🌍 Geografiya</h3>
+            <p>Yer, iqlim, xaritalar va tabiiy resurslar.</p>
+        </div>
+
+        <div class="subject history">
+            <h3>🏛️ Tarix</h3>
+            <p>Insoniyat tarixi va muhim voqealar.</p>
+        </div>
+
+        <div class="subject informatics">
+            <h3>💻 Informatika</h3>
+            <p>Algoritmlar, kompyuter asoslari va IT fikrlash.</p>
+        </div>
+
+        <div class="subject literature">
+            <h3>📖 Adabiyot</h3>
+            <p>Asarlar, mualliflar va tahliliy o‘qish.</p>
+        </div>
+
+    </section>
+
+    <!-- CHAT TUGMASI -->
+    <button class="chat-btn fan-btn" onclick="toggleChat()">
+        📘 Fan AL Chat
+    </button>
+
+    <footer class="footer">
+        <button onclick="location.href='index.html'">← Asosiy sahifa</button>
+    </footer>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

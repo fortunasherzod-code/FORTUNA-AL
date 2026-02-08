@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Sport AL | FORTUNA AL</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- SPORT ORQA FON -->
+<div class="bg sport-bg">
+    <div class="sport-energy"></div>
+    <div class="sport-lines"></div>
+</div>
+
+<!-- CHAT PANEL -->
+<div class="chat-panel sport-chat" id="chatPanel">
+    <div class="chat-header">
+        <span>Sport AL • Performance AI</span>
+        <button onclick="toggleChat()">✕</button>
+    </div>
+
+    <div class="chat-body">
+        <div class="chat-msg bot">
+            🏋️ Salom!  
+            Men Sport AL — mashg‘ulot, tiklanish va natijani tahlil qiluvchi AI yordamchi.  
+            (Demo rejim – AI API ulanmagan)
+        </div>
+    </div>
+
+    <div class="chat-input">
+        <input type="text" placeholder="Masalan: haftalik mashg‘ulot rejasi" />
+        <button onclick="sendChat()">Yuborish</button>
+    </div>
+</div>
+
+<!-- ASOSIY KONTENT -->
+<main class="wrapper">
+
+    <header class="header sport-header">
+        <h1>Sport AL</h1>
+        <p>Kuch • Tezlik • Tiklanish • Natija</p>
+    </header>
+
+    <!-- SPORT METRIKALAR -->
+    <section class="sport-metrics">
+        <div class="metric">
+            <span class="value">⚡</span>
+            <span class="label">Tezlik</span>
+        </div>
+        <div class="metric">
+            <span class="value">💪</span>
+            <span class="label">Kuch</span>
+        </div>
+        <div class="metric">
+            <span class="value">❤️</span>
+            <span class="label">Chidamlilik</span>
+        </div>
+        <div class="metric">
+            <span class="value">🧘</span>
+            <span class="label">Tiklanish</span>
+        </div>
+    </section>
+
+    <!-- SPORT KARTALAR -->
+    <section class="content sport-content">
+
+        <div class="card sport-card">
+            <h3>🏋️ Mashg‘ulot rejasi</h3>
+            <p>
+                Maqsadga mos mashqlar, yuklama va haftalik balans.
+            </p>
+        </div>
+
+        <div class="card sport-card">
+            <h3>🥗 Ovqatlanish</h3>
+            <p>
+                Energiya, oqsil va tiklanish uchun muvozanatli ratsion.
+            </p>
+        </div>
+
+        <div class="card sport-card">
+            <h3>📊 Natijani tahlil qilish</h3>
+            <p>
+                Statistik ko‘rsatkichlar va rivojlanish monitoringi.
+            </p>
+        </div>
+
+        <div class="card sport-card">
+            <h3>🛌 Tiklanish</h3>
+            <p>
+                Uyqu, dam olish va jarohatlardan himoyalanish.
+            </p>
+        </div>
+
+    </section>
+
+    <!-- CHAT TUGMASI -->
+    <button class="chat-btn sport-btn" onclick="toggleChat()">
+        🏃 Sport AL Chat
+    </button>
+
+    <footer class="footer">
+        <button onclick="location.href='index.html'">← Asosiy sahifa</button>
+    </footer>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

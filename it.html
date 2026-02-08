@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>IT AL | FORTUNA AL</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ORQA FON -->
+<div class="bg it-bg">
+    <div class="it-lines"></div>
+    <div class="it-glow"></div>
+</div>
+
+<!-- CHAT PANEL -->
+<div class="chat-panel it-chat" id="chatPanel">
+    <div class="chat-header">
+        <span>IT AL • AI Mentor</span>
+        <button onclick="toggleChat()">✕</button>
+    </div>
+
+    <div class="chat-body">
+        <div class="chat-msg bot">
+            👋 Salom!  
+            Men IT AL man — dasturlash bo‘yicha AI mentor.  
+            (Demo rejim, API ulanmagan)
+        </div>
+    </div>
+
+    <div class="chat-input">
+        <input id="chatInput" type="text" placeholder="Masalan: JavaScript nima?" />
+        <button onclick="sendChat()">Yuborish</button>
+    </div>
+</div>
+
+<!-- ASOSIY KONTENT -->
+<main class="wrapper">
+
+    <header class="header it-header">
+        <h1>IT AL</h1>
+        <p>Dasturlash • Algoritmlar • AI Mentor</p>
+    </header>
+
+    <!-- TERMINAL BLOK -->
+    <section class="terminal">
+        <div class="terminal-header">
+            <span>terminal</span>
+        </div>
+        <pre class="terminal-body">
+$ npm install future
+✔ learning modules loaded
+✔ algorithms ready
+✔ ai mentor initialized
+        </pre>
+    </section>
+
+    <!-- IT KARTALAR -->
+    <section class="content it-content">
+
+        <div class="card code">
+            <h3>💡 Dasturlash asoslari</h3>
+            <p>
+                Algoritmik fikrlash, ma’lumot turlari va dastur tuzilmasi.
+            </p>
+        </div>
+
+        <div class="card code">
+            <h3>🧩 Backend & Frontend</h3>
+            <p>
+                Server, API, ma’lumotlar bazasi va foydalanuvchi interfeysi.
+            </p>
+        </div>
+
+        <div class="card code">
+            <h3>🤖 AI va avtomatlashtirish</h3>
+            <p>
+                Sun’iy intellekt yordamida kod yozish va tahlil qilish.
+            </p>
+        </div>
+
+        <div class="card code">
+            <h3>🛠️ Amaliy ko‘nikmalar</h3>
+            <p>
+                GitHub, testlash, debugging va real loyihalar.
+            </p>
+        </div>
+
+    </section>
+
+    <!-- CHAT TUGMASI -->
+    <button class="chat-btn it-btn" onclick="toggleChat()">
+        💻 IT AL Chat
+    </button>
+
+    <footer class="footer">
+        <button onclick="location.href='index.html'">← Asosiy sahifa</button>
+    </footer>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

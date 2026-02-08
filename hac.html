@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Hac AL | FORTUNA AL</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- HAC ORQA FON -->
+<div class="bg hac-bg">
+    <div class="hac-scan"></div>
+    <div class="hac-grid"></div>
+</div>
+
+<!-- CHAT PANEL -->
+<div class="chat-panel hac-chat" id="chatPanel">
+    <div class="chat-header">
+        <span>Hac AL • Cyber Defense</span>
+        <button onclick="toggleChat()">✕</button>
+    </div>
+
+    <div class="chat-body">
+        <div class="chat-msg bot">
+            🛡️ Salom.  
+            Men Hac AL — kiberxavfsizlik va himoya bo‘yicha AI yordamchi.  
+            Bu bo‘lim faqat <strong>ethical hacking</strong> asosida ishlaydi.  
+            (Demo rejim – AI API ulanmagan)
+        </div>
+    </div>
+
+    <div class="chat-input">
+        <input type="text" placeholder="Masalan: phishing nima?" />
+        <button onclick="sendChat()">Yuborish</button>
+    </div>
+</div>
+
+<!-- ASOSIY KONTENT -->
+<main class="wrapper">
+
+    <header class="header hac-header">
+        <h1>Hac AL</h1>
+        <p>Cyber Security • Ethical Hacking • Himoya</p>
+    </header>
+
+    <!-- TERMINAL BLOK -->
+    <section class="terminal hac-terminal">
+        <div class="terminal-header">security_scan.sh</div>
+        <pre class="terminal-body">
+$ initializing security audit...
+✔ firewall check
+✔ phishing detection
+✔ vulnerability scan
+✔ system integrity: stable
+        </pre>
+    </section>
+
+    <!-- HAC KONTENT -->
+    <section class="content hac-content">
+
+        <div class="card hac-card">
+            <h3>🛡️ Ethical hacking</h3>
+            <p>
+                Tizimdagi zaifliklarni aniqlash va ularni bartaraf etish.
+            </p>
+        </div>
+
+        <div class="card hac-card">
+            <h3>🎣 Phishing himoyasi</h3>
+            <p>
+                Zararli havolalar, soxta saytlar va firibgarlikni aniqlash.
+            </p>
+        </div>
+
+        <div class="card hac-card">
+            <h3>🔐 Tizim xavfsizligi</h3>
+            <p>
+                Parollar, autentifikatsiya va ma’lumotlarni himoyalash.
+            </p>
+        </div>
+
+        <div class="card hac-card">
+            <h3>🧪 Vulnerability tahlil</h3>
+            <p>
+                Xavfsizlik zaifliklarini tahlil qilish va baholash.
+            </p>
+        </div>
+
+        <div class="card hac-card">
+            <h3>📚 Cyber savodxonlik</h3>
+            <p>
+                Foydalanuvchilar uchun xavfsiz internet odatlari.
+            </p>
+        </div>
+
+        <div class="card hac-card">
+            <h3>⚖️ Qonuniylik</h3>
+            <p>
+                Kiberxavfsizlik faqat ruxsat va qonun doirasida.
+            </p>
+        </div>
+
+    </section>
+
+    <!-- CHAT TUGMASI -->
+    <button class="chat-btn hac-btn" onclick="toggleChat()">
+        🕶️ Hac AL Chat
+    </button>
+
+    <footer class="footer">
+        <button onclick="location.href='index.html'">← Asosiy sahifa</button>
+    </footer>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

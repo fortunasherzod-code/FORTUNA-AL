@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Sun’iy Intellekt AL | FORTUNA AL</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- AI ORQA FON -->
+<div class="bg ai-bg">
+    <div class="ai-neural"></div>
+    <div class="ai-particles"></div>
+</div>
+
+<!-- CHAT PANEL -->
+<div class="chat-panel ai-chat" id="chatPanel">
+    <div class="chat-header">
+        <span>Sun’iy Intellekt AL • AI Core</span>
+        <button onclick="toggleChat()">✕</button>
+    </div>
+
+    <div class="chat-body">
+        <div class="chat-msg bot">
+            🧠 Men Sun’iy Intellekt AL man.  
+            Bu bo‘lim AI tushunchalari va ishlash tamoyillarini tushuntiradi.  
+            (Demo rejim – AI API ulanmagan)
+        </div>
+    </div>
+
+    <div class="chat-input">
+        <input type="text" placeholder="Masalan: Sun’iy intellekt nima?" />
+        <button onclick="sendChat()">Yuborish</button>
+    </div>
+</div>
+
+<!-- ASOSIY KONTENT -->
+<main class="wrapper">
+
+    <!-- HEADER -->
+    <header class="header ai-header">
+        <h1>Sun’iy Intellekt AL</h1>
+        <p>Ma’lumot • Model • O‘rganish • Qaror</p>
+    </header>
+
+    <!-- AI MARKAZIY BLOK -->
+    <section class="ai-core">
+        <div class="core-circle">
+            <span>AI CORE</span>
+        </div>
+
+        <div class="core-info">
+            <p>
+                Sun’iy intellekt — bu ma’lumot asosida o‘rganib,
+                mustaqil qaror chiqarishga qodir tizimlar majmuasi.
+            </p>
+        </div>
+    </section>
+
+    <!-- AI MODULLAR -->
+    <section class="content ai-content">
+
+        <div class="card ai-card">
+            <h3>📊 Ma’lumot (Data)</h3>
+            <p>
+                AI’ning asosi — sifatli va toza ma’lumot.
+                Ma’lumot qancha aniq bo‘lsa, natija shuncha ishonchli bo‘ladi.
+            </p>
+        </div>
+
+        <div class="card ai-card">
+            <h3>🧠 Model</h3>
+            <p>
+                Model — bu AI’ning fikrlash mexanizmi.
+                U naqshlarni o‘rganadi va taxminlar beradi.
+            </p>
+        </div>
+
+        <div class="card ai-card">
+            <h3>🔁 O‘rganish (Training)</h3>
+            <p>
+                AI o‘tmish ma’lumotlar orqali xatolarini tuzatib,
+                vaqt o‘tishi bilan yaxshilanadi.
+            </p>
+        </div>
+
+        <div class="card ai-card">
+            <h3>⚖️ Qaror chiqarish</h3>
+            <p>
+                AI ehtimollik va mantiq asosida qaror chiqaradi,
+                lekin mas’uliyat har doim insonda qoladi.
+            </p>
+        </div>
+
+    </section>
+
+    <!-- CHAT TUGMASI -->
+    <button class="chat-btn ai-btn" onclick="toggleChat()">
+        🧠 AI Chat
+    </button>
+
+    <footer class="footer">
+        <button onclick="location.href='index.html'">← Asosiy sahifa</button>
+    </footer>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

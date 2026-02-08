@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Fishing AL | FORTUNA AL</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ORQA FON -->
+<div class="bg">
+    <div class="bg-gradient"></div>
+    <div class="bg-grid"></div>
+</div>
+
+<!-- CHAT PANEL -->
+<div class="chat-panel" id="chatPanel">
+    <div class="chat-header">
+        <span>Fishing AL Chat</span>
+        <button onclick="toggleChat()">✕</button>
+    </div>
+
+    <div class="chat-body">
+        <div class="chat-msg bot">
+            Men Fishing AL man.  
+            Shubhali havola va firibgarliklardan himoyalash uchun yaratilganman.
+        </div>
+    </div>
+
+    <div class="chat-input">
+        <input id="chatInput" type="text" placeholder="Savol yozing..." />
+        <button onclick="sendChat()">Yuborish</button>
+    </div>
+</div>
+
+<!-- ASOSIY KONTENT -->
+<main class="wrapper">
+
+    <header class="header">
+        <h1>Fishing AL</h1>
+        <p>Phishing va zararli havolalardan himoya</p>
+    </header>
+
+    <section class="content fishing">
+
+        <div class="card danger">
+            <h3>⚠️ Shubhali havola tekshirish</h3>
+            <p>
+                Agar sizga noma’lum yoki shubhali havola yuborilgan bo‘lsa,
+                uni quyidagi maydonga joylab tekshirtiring.
+            </p>
+
+            <input class="link-input" type="text" placeholder="https://example.com" />
+            <button class="scan-btn" onclick="scanLink()">Tekshirish</button>
+        </div>
+
+        <div class="card">
+            <h3>🛑 Fishing nima?</h3>
+            <p>
+                Fishing — bu foydalanuvchini aldab, shaxsiy ma’lumot yoki
+                parolni qo‘lga kiritish usuli.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🔐 Qanday himoyalanish mumkin?</h3>
+            <p>
+                Har doim havola manzilini tekshiring, ishonchsiz saytga
+                ma’lumot kiritmang va ikki bosqichli himoyadan foydalaning.
+            </p>
+        </div>
+
+    </section>
+
+    <!-- CHAT TUGMASI -->
+    <button class="chat-btn" onclick="toggleChat()">
+        🛡️ Fishing AL Chat
+    </button>
+
+    <footer class="footer">
+        <button onclick="location.href='index.html'">← Asosiy sahifa</button>
+    </footer>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

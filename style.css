@@ -1,0 +1,1013 @@
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== ASOSIY TAN ===== */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #eafffa;
+    background: #010308;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* ===== ORQA FON ===== */
+.bg {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+}
+
+.bg-gradient {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at top,
+        #0b1c2d 0%,
+        #02040a 60%,
+        #000000 100%);
+}
+
+.bg-grid {
+    position: absolute;
+    inset: 0;
+    background-image:
+        linear-gradient(rgba(0,255,200,0.06) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0,255,200,0.06) 1px, transparent 1px);
+    background-size: 40px 40px;
+    opacity: 0.35;
+}
+
+.bg-mask {
+    position: absolute;
+    inset: 0;
+    background-image: url("https://i.imgur.com/8QZQZQp.png");
+    background-repeat: repeat;
+    background-size: 300px;
+    opacity: 0.035;
+}
+
+/* ===== KONTENT O‘RASH ===== */
+.wrapper {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+/* ===== HEADER ===== */
+.header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.header h1 {
+    font-size: clamp(36px, 6vw, 56px);
+    letter-spacing: 6px;
+    color: #00ffe0;
+    text-shadow: 0 0 30px rgba(0,255,224,0.4);
+}
+
+.header p {
+    margin-top: 12px;
+    color: #9fffea;
+    opacity: 0.85;
+}
+
+/* ===== MENU ===== */
+.menu {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(200px, 1fr));
+    gap: 60px;
+    margin-bottom: 50px;
+}
+
+.col {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* ===== TUGMALAR ===== */
+button {
+    padding: 16px 18px;
+    background: rgba(6, 12, 30, 0.85);
+    border: 1px solid rgba(0,255,224,0.35);
+    color: #d9fff6;
+    font-size: 15px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    backdrop-filter: blur(8px);
+    transition: all 0.35s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+button::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        120deg,
+        transparent,
+        rgba(0,255,224,0.25),
+        transparent
+    );
+    transform: translateX(-120%);
+    transition: 0.6s;
+}
+
+button:hover::after {
+    transform: translateX(120%);
+}
+
+button:hover {
+    color: #00ffe0;
+    border-color: #00ffe0;
+    box-shadow: 0 0 25px rgba(0,255,224,0.35);
+    transform: translateY(-2px);
+}
+
+/* ===== FOOTER ===== */
+.footer {
+    text-align: center;
+}
+
+.edu {
+    background: linear-gradient(135deg, #ffd700, #c9a800);
+    color: #000;
+    border: none;
+    font-weight: bold;
+}
+
+/* ===== TELEFON MOSLASHUV ===== */
+@media (max-width: 700px) {
+    .menu {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+}
+
+
+
+
+
+/* ===== BIZNES KONTENT ===== */
+.content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 24px;
+    max-width: 1100px;
+    width: 100%;
+    margin-bottom: 60px;
+}
+
+.card {
+    background: rgba(8, 16, 40, 0.75);
+    border: 1px solid rgba(0,255,224,0.25);
+    padding: 24px;
+    backdrop-filter: blur(8px);
+}
+
+.card h3 {
+    color: #00ffe0;
+    margin-bottom: 10px;
+}
+
+.card p {
+    opacity: 0.9;
+    line-height: 1.5;
+}
+
+/* ===== CHAT TUGMASI ===== */
+.chat-btn {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 10;
+}
+
+/* ===== CHAT PANEL ===== */
+.chat-panel {
+    position: fixed;
+    right: -360px;
+    top: 0;
+    width: 340px;
+    height: 100vh;
+    background: #050b1f;
+    border-left: 1px solid rgba(0,255,224,0.3);
+    display: flex;
+    flex-direction: column;
+    transition: 0.4s;
+    z-index: 20;
+}
+
+.chat-panel.open {
+    right: 0;
+}
+
+.chat-header {
+    padding: 16px;
+    background: #020717;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(0,255,224,0.2);
+}
+
+.chat-header button {
+    width: auto;
+    padding: 6px 10px;
+}
+
+.chat-body {
+    flex: 1;
+    padding: 16px;
+    overflow-y: auto;
+}
+
+.chat-msg {
+    background: rgba(0,255,224,0.1);
+    padding: 10px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.chat-input {
+    padding: 12px;
+    border-top: 1px solid rgba(0,255,224,0.2);
+    display: flex;
+    gap: 8px;
+}
+
+.chat-input input {
+    flex: 1;
+    padding: 8px;
+    background: #020717;
+    border: 1px solid rgba(0,255,224,0.3);
+    color: #fff;
+}
+
+
+
+
+
+
+/* ===== FISHING MAXSUS ===== */
+
+.fishing .danger {
+    border-color: rgba(255,80,80,0.6);
+}
+
+.fishing .danger h3 {
+    color: #ff6b6b;
+}
+
+.link-input {
+    width: 100%;
+    margin-top: 12px;
+    margin-bottom: 12px;
+    padding: 10px;
+    background: #020717;
+    border: 1px solid rgba(255,80,80,0.6);
+    color: #fff;
+}
+
+.scan-btn {
+    background: linear-gradient(135deg, #ff4d4d, #c93030);
+    color: #fff;
+    border: none;
+    font-weight: bold;
+}
+
+
+
+
+
+/* ===== IT AL MAXSUS ===== */
+
+.it-bg {
+    background: radial-gradient(circle at top, #1b1235, #05030c);
+}
+
+.it-lines {
+    position: absolute;
+    inset: 0;
+    background-image:
+        linear-gradient(rgba(180,120,255,0.08) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(180,120,255,0.08) 1px, transparent 1px);
+    background-size: 60px 60px;
+}
+
+.it-glow {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at center, rgba(120,80,255,0.15), transparent 70%);
+}
+
+/* IT HEADER */
+.it-header h1 {
+    color: #b58cff;
+    text-shadow: 0 0 25px rgba(160,120,255,0.5);
+}
+
+.it-header p {
+    color: #d7c7ff;
+}
+
+/* TERMINAL */
+.terminal {
+    width: 100%;
+    max-width: 900px;
+    background: #0b0817;
+    border: 1px solid rgba(180,120,255,0.4);
+    margin-bottom: 40px;
+    box-shadow: 0 0 30px rgba(160,120,255,0.15);
+}
+
+.terminal-header {
+    padding: 10px 14px;
+    background: #120d25;
+    color: #b58cff;
+    font-size: 14px;
+}
+
+.terminal-body {
+    padding: 16px;
+    color: #e5dcff;
+    font-family: "Courier New", monospace;
+    font-size: 14px;
+}
+
+/* IT KONTENT */
+.it-content .code {
+    border-color: rgba(180,120,255,0.4);
+}
+
+.it-content .code h3 {
+    color: #c7a8ff;
+}
+
+/* IT CHAT */
+.it-chat {
+    background: #0b0817;
+    border-left-color: rgba(180,120,255,0.4);
+}
+
+.it-btn {
+    background: linear-gradient(135deg, #7f5cff, #4b2bd6);
+    color: #fff;
+}
+
+
+
+
+/* ===== SUN’IY INTELLEKT AL ===== */
+
+.ai-bg {
+    background: radial-gradient(circle at center, #0a1a2f, #02050c);
+}
+
+/* NEYRON TO‘R */
+.ai-neural {
+    position: absolute;
+    inset: 0;
+    background-image:
+        radial-gradient(circle, rgba(0,200,255,0.12) 1px, transparent 1px);
+    background-size: 60px 60px;
+    opacity: 0.35;
+}
+
+/* ZARRACHALAR */
+.ai-particles {
+    position: absolute;
+    inset: 0;
+    background:
+        repeating-linear-gradient(
+            90deg,
+            transparent,
+            transparent 40px,
+            rgba(0,200,255,0.04) 41px,
+            transparent 42px
+        );
+}
+
+/* HEADER */
+.ai-header h1 {
+    color: #66d9ff;
+    text-shadow: 0 0 30px rgba(100,200,255,0.45);
+}
+
+.ai-header p {
+    color: #bdefff;
+}
+
+/* AI CORE */
+.ai-core {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 60px;
+}
+
+.core-circle {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    border: 2px solid rgba(100,200,255,0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #66d9ff;
+    font-weight: bold;
+    letter-spacing: 2px;
+    box-shadow: 0 0 40px rgba(100,200,255,0.25);
+    margin-bottom: 20px;
+}
+
+.core-info {
+    max-width: 520px;
+    text-align: center;
+    opacity: 0.9;
+}
+
+/* AI KARTALAR */
+.ai-card {
+    border-color: rgba(100,200,255,0.4);
+}
+
+.ai-card h3 {
+    color: #8fe3ff;
+}
+
+/* AI CHAT */
+.ai-chat {
+    background: #040b18;
+    border-left-color: rgba(100,200,255,0.4);
+}
+
+.ai-btn {
+    background: linear-gradient(135deg, #4db8ff, #1f6bff);
+    color: #fff;
+}
+
+
+
+/* ===== SPORT AL ===== */
+
+.sport-bg {
+    background: radial-gradient(circle at top, #1a0f0f, #050202);
+}
+
+/* ENERGIYA YALTIROQ */
+.sport-energy {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at center, rgba(255,80,80,0.18), transparent 65%);
+}
+
+/* HARAKAT CHIZIQLARI */
+.sport-lines {
+    position: absolute;
+    inset: 0;
+    background-image:
+        linear-gradient(120deg, rgba(255,80,80,0.08) 1px, transparent 1px);
+    background-size: 80px 80px;
+}
+
+/* SPORT HEADER */
+.sport-header h1 {
+    color: #ff6b6b;
+    text-shadow: 0 0 30px rgba(255,80,80,0.5);
+}
+
+.sport-header p {
+    color: #ffd1d1;
+}
+
+/* METRIKALAR */
+.sport-metrics {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 20px;
+    width: 100%;
+    max-width: 900px;
+    margin-bottom: 50px;
+}
+
+.metric {
+    background: rgba(20,5,5,0.7);
+    border: 1px solid rgba(255,80,80,0.35);
+    padding: 18px;
+    text-align: center;
+    backdrop-filter: blur(6px);
+}
+
+.metric .value {
+    font-size: 26px;
+    display: block;
+}
+
+.metric .label {
+    margin-top: 6px;
+    opacity: 0.85;
+}
+
+/* SPORT KARTALAR */
+.sport-card {
+    border-color: rgba(255,80,80,0.45);
+}
+
+.sport-card h3 {
+    color: #ff9a9a;
+}
+
+/* SPORT CHAT */
+.sport-chat {
+    background: #120505;
+    border-left-color: rgba(255,80,80,0.45);
+}
+
+.sport-btn {
+    background: linear-gradient(135deg, #ff4d4d, #b32020);
+    color: #fff;
+}
+
+
+
+
+
+/* ===== TRADING AL ===== */
+
+.trading-bg {
+    background: radial-gradient(circle at top, #07140d, #010302);
+}
+
+/* BOZOR GRID */
+.trading-grid {
+    position: absolute;
+    inset: 0;
+    background-image:
+        linear-gradient(rgba(0,255,120,0.08) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0,255,120,0.08) 1px, transparent 1px);
+    background-size: 70px 70px;
+    opacity: 0.35;
+}
+
+/* YENGIL YALTIROQ */
+.trading-glow {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at center, rgba(0,255,120,0.15), transparent 65%);
+}
+
+/* HEADER */
+.trading-header h1 {
+    color: #00ff9c;
+    text-shadow: 0 0 30px rgba(0,255,160,0.45);
+}
+
+.trading-header p {
+    color: #b6ffe3;
+}
+
+/* PANEL */
+.trading-panel {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 20px;
+    width: 100%;
+    max-width: 900px;
+    margin-bottom: 50px;
+}
+
+.panel-box {
+    background: rgba(5, 20, 12, 0.75);
+    border: 1px solid rgba(0,255,120,0.35);
+    padding: 18px;
+    text-align: center;
+    backdrop-filter: blur(6px);
+}
+
+.panel-title {
+    display: block;
+    opacity: 0.85;
+    margin-bottom: 6px;
+}
+
+.panel-value {
+    font-weight: bold;
+}
+
+.panel-box.up {
+    border-color: rgba(0,255,120,0.6);
+}
+
+.panel-box.down {
+    border-color: rgba(255,80,80,0.6);
+}
+
+.panel-box.neutral {
+    border-color: rgba(200,200,200,0.4);
+}
+
+/* TRADING KARTALAR */
+.trading-card {
+    border-color: rgba(0,255,120,0.45);
+}
+
+.trading-card h3 {
+    color: #7dffd0;
+}
+
+/* TRADING CHAT */
+.trading-chat {
+    background: #03150c;
+    border-left-color: rgba(0,255,120,0.45);
+}
+
+.trading-btn {
+    background: linear-gradient(135deg, #00c97a, #007f4f);
+    color: #fff;
+}
+
+
+
+
+/* ===== FAN AL ===== */
+
+.fan-bg {
+    background: radial-gradient(circle at top, #eef3ff, #cfd9ff);
+}
+
+/* YORUG‘LIK */
+.fan-light {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at center, rgba(255,255,255,0.6), transparent 70%);
+}
+
+/* NAQSH */
+.fan-pattern {
+    position: absolute;
+    inset: 0;
+    background-image:
+        repeating-linear-gradient(
+            45deg,
+            rgba(100,120,255,0.08),
+            rgba(100,120,255,0.08) 1px,
+            transparent 1px,
+            transparent 16px
+        );
+}
+
+/* HEADER */
+.fan-header h1 {
+    color: #3a4bdc;
+    text-shadow: none;
+}
+
+.fan-header p {
+    color: #4a5ae0;
+}
+
+/* FANLAR */
+.fan-subjects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 24px;
+    max-width: 1100px;
+    width: 100%;
+    margin-bottom: 60px;
+}
+
+.subject {
+    background: rgba(255,255,255,0.75);
+    border: 1px solid rgba(120,140,255,0.35);
+    padding: 22px;
+    backdrop-filter: blur(6px);
+    color: #1a1a1a;
+}
+
+.subject h3 {
+    margin-bottom: 8px;
+}
+
+/* FAN RANGLARI */
+.math { border-left: 5px solid #4b6bff; }
+.physics { border-left: 5px solid #ff7b54; }
+.chemistry { border-left: 5px solid #6bcf9b; }
+.biology { border-left: 5px solid #5cb85c; }
+.geography { border-left: 5px solid #f0ad4e; }
+.history { border-left: 5px solid #8e6ad6; }
+.informatics { border-left: 5px solid #5bc0de; }
+.literature { border-left: 5px solid #d9534f; }
+
+/* FAN CHAT */
+.fan-chat {
+    background: #f3f6ff;
+    border-left-color: rgba(100,120,255,0.5);
+    color: #000;
+}
+
+.fan-btn {
+    background: linear-gradient(135deg, #5a6cff, #3a4bdc);
+    color: #fff;
+}
+
+
+
+
+
+
+/* ===== RIVOJLANISH AL ===== */
+
+.growth-bg {
+    background: radial-gradient(circle at top, #0f2e2a, #040a09);
+}
+
+/* TO‘LQIN */
+.growth-wave {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at bottom, rgba(80,200,160,0.18), transparent 70%);
+}
+
+/* YUMSHOQ YORUG‘LIK */
+.growth-light {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at center, rgba(120,255,210,0.08), transparent 70%);
+}
+
+/* HEADER */
+.growth-header h1 {
+    color: #7fffd4;
+    text-shadow: 0 0 25px rgba(120,255,210,0.35);
+}
+
+.growth-header p {
+    color: #caffee;
+}
+
+/* MARKAZIY FIKR */
+.growth-core {
+    max-width: 720px;
+    text-align: center;
+    margin-bottom: 50px;
+    font-size: 17px;
+    opacity: 0.95;
+}
+
+/* KARTALAR */
+.growth-card {
+    border-color: rgba(120,255,210,0.4);
+}
+
+.growth-card h3 {
+    color: #9affdf;
+}
+
+/* CHAT */
+.growth-chat {
+    background: #071816;
+    border-left-color: rgba(120,255,210,0.4);
+}
+
+.growth-btn {
+    background: linear-gradient(135deg, #6bffcf, #1fa87a);
+    color: #003b2e;
+    font-weight: bold;
+}
+
+
+
+
+/* ===== MANIPULATSIYA AL ===== */
+
+.mind-bg {
+    background: radial-gradient(circle at top, #2b2a30, #0e0d11);
+}
+
+/* MAYDA SHOVQIN */
+.mind-noise {
+    position: absolute;
+    inset: 0;
+    background-image:
+        repeating-linear-gradient(
+            0deg,
+            rgba(255,255,255,0.03),
+            rgba(255,255,255,0.03) 1px,
+            transparent 1px,
+            transparent 3px
+        );
+    opacity: 0.4;
+}
+
+/* SOYA */
+.mind-shadow {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at center, rgba(120,110,160,0.18), transparent 70%);
+}
+
+/* HEADER */
+.mind-header h1 {
+    color: #d4cfff;
+    text-shadow: none;
+    letter-spacing: 4px;
+}
+
+.mind-header p {
+    color: #bdb8d6;
+}
+
+/* MARKAZIY FIKR */
+.mind-core {
+    max-width: 760px;
+    text-align: center;
+    margin-bottom: 50px;
+    font-size: 17px;
+    color: #e2e0f0;
+}
+
+/* KARTALAR */
+.mind-card {
+    background: rgba(30,28,40,0.75);
+    border-color: rgba(150,140,200,0.35);
+}
+
+.mind-card h3 {
+    color: #e6e2ff;
+}
+
+/* CHAT */
+.mind-chat {
+    background: #1a1824;
+    border-left-color: rgba(150,140,200,0.4);
+}
+
+.mind-btn {
+    background: linear-gradient(135deg, #8b85a5, #5f5a78);
+    color: #fff;
+}
+
+
+
+
+
+
+
+/* ===== HAC AL ===== */
+
+.hac-bg {
+    background: radial-gradient(circle at top, #02140b, #000000);
+}
+
+/* SKAN CHIZIQ */
+.hac-scan {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to bottom,
+        transparent,
+        rgba(0,255,120,0.12),
+        transparent
+    );
+    animation: scanMove 6s linear infinite;
+}
+
+@keyframes scanMove {
+    from { background-position-y: -100%; }
+    to { background-position-y: 100%; }
+}
+
+/* GRID */
+.hac-grid {
+    position: absolute;
+    inset: 0;
+    background-image:
+        linear-gradient(rgba(0,255,120,0.08) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0,255,120,0.08) 1px, transparent 1px);
+    background-size: 80px 80px;
+    opacity: 0.35;
+}
+
+/* HEADER */
+.hac-header h1 {
+    color: #00ff9c;
+    text-shadow: 0 0 30px rgba(0,255,140,0.5);
+}
+
+.hac-header p {
+    color: #9dffcc;
+}
+
+/* TERMINAL */
+.hac-terminal {
+    border-color: rgba(0,255,120,0.5);
+    box-shadow: 0 0 30px rgba(0,255,120,0.2);
+}
+
+/* KARTALAR */
+.hac-card {
+    border-color: rgba(0,255,120,0.45);
+}
+
+.hac-card h3 {
+    color: #7dffd0;
+}
+
+/* CHAT */
+.hac-chat {
+    background: #00140a;
+    border-left-color: rgba(0,255,120,0.45);
+}
+
+.hac-btn {
+    background: linear-gradient(135deg, #00ff9c, #007f4f);
+    color: #003b20;
+    font-weight: bold;
+}
+
+
+
+
+
+
+
+/* ===== O‘QISH UCHUN ===== */
+
+.edu-bg {
+    background: radial-gradient(circle at top, #0d1b2a, #020408);
+}
+
+/* YORUG‘LIK */
+.edu-light {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at center, rgba(120,180,255,0.18), transparent 70%);
+}
+
+/* CHIZIQLAR */
+.edu-lines {
+    position: absolute;
+    inset: 0;
+    background-image:
+        linear-gradient(rgba(120,180,255,0.06) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(120,180,255,0.06) 1px, transparent 1px);
+    background-size: 90px 90px;
+}
+
+/* HEADER */
+.edu-header h1 {
+    color: #a8cfff;
+    text-shadow: 0 0 25px rgba(120,180,255,0.4);
+}
+
+.edu-header p {
+    color: #cfe2ff;
+}
+
+/* O‘QUV KARTALAR */
+.edu-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 26px;
+    max-width: 1100px;
+    width: 100%;
+    margin-bottom: 60px;
+}
+
+.edu-card {
+    background: rgba(10,20,40,0.75);
+    border: 1px solid rgba(120,180,255,0.4);
+    padding: 24px;
+    backdrop-filter: blur(8px);
+}
+
+.edu-card h3 {
+    color: #d9ecff;
+    margin-bottom: 10px;
+}
+
+.edu-card p {
+    opacity: 0.9;
+    line-height: 1.5;
+}
+
+/* TELEGRAM TUGMA */
+.edu-link {
+    display: inline-block;
+    margin-top: 14px;
+    padding: 10px 16px;
+    background: linear-gradient(135deg, #4da3ff, #1e6fd9);
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+}

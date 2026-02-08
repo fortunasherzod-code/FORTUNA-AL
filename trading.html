@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Trading AL | FORTUNA AL</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- TRADING ORQA FON -->
+<div class="bg trading-bg">
+    <div class="trading-grid"></div>
+    <div class="trading-glow"></div>
+</div>
+
+<!-- CHAT PANEL -->
+<div class="chat-panel trading-chat" id="chatPanel">
+    <div class="chat-header">
+        <span>Trading AL • Market Analysis</span>
+        <button onclick="toggleChat()">✕</button>
+    </div>
+
+    <div class="chat-body">
+        <div class="chat-msg bot">
+            📈 Salom!  
+            Men Trading AL — bozor tahlili va riskni tushuntiruvchi AI yordamchi.  
+            ❗ Bu bo‘lim faqat o‘rganish uchun.  
+            (Demo rejim – AI API ulanmagan)
+        </div>
+    </div>
+
+    <div class="chat-input">
+        <input type="text" placeholder="Masalan: Risk management nima?" />
+        <button onclick="sendChat()">Yuborish</button>
+    </div>
+</div>
+
+<!-- ASOSIY KONTENT -->
+<main class="wrapper">
+
+    <header class="header trading-header">
+        <h1>Trading AL</h1>
+        <p>Tahlil • Risk • Intizom • Strategiya</p>
+    </header>
+
+    <!-- BOZOR PANELI -->
+    <section class="trading-panel">
+        <div class="panel-box up">
+            <span class="panel-title">Trend</span>
+            <span class="panel-value">⬆ Bullish</span>
+        </div>
+        <div class="panel-box neutral">
+            <span class="panel-title">Volatility</span>
+            <span class="panel-value">⚖ O‘rtacha</span>
+        </div>
+        <div class="panel-box down">
+            <span class="panel-title">Risk</span>
+            <span class="panel-value">⬇ Yuqori</span>
+        </div>
+    </section>
+
+    <!-- TRADING KARTALAR -->
+    <section class="content trading-content">
+
+        <div class="card trading-card">
+            <h3>📊 Texnik tahlil</h3>
+            <p>
+                Grafiklar, trend chiziqlari va indikatorlar orqali bozorni tushunish.
+            </p>
+        </div>
+
+        <div class="card trading-card">
+            <h3>📰 Fundamental tahlil</h3>
+            <p>
+                Yangiliklar, iqtisodiy ko‘rsatkichlar va voqealarning ta’siri.
+            </p>
+        </div>
+
+        <div class="card trading-card">
+            <h3>⚖️ Risk management</h3>
+            <p>
+                Stop-loss, pozitsiya hajmi va kapitalni himoyalash.
+            </p>
+        </div>
+
+        <div class="card trading-card">
+            <h3>🧠 Psixologiya</h3>
+            <p>
+                Emotsiyalarni boshqarish va intizomli savdo qilish.
+            </p>
+        </div>
+
+    </section>
+
+    <!-- CHAT TUGMASI -->
+    <button class="chat-btn trading-btn" onclick="toggleChat()">
+        📉 Trading AL Chat
+    </button>
+
+    <footer class="footer">
+        <button onclick="location.href='index.html'">← Asosiy sahifa</button>
+    </footer>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
